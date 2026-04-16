@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Me contacter — Hop Prod</title>
+  <meta name="description" content="Contactez Vanille pour un projet photo ou vidéo : mariage, équestre, restauration. Basée en Bretagne.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav scrolled">
+    <div class="nav-left">
+      <a href="equestre.html">équestre</a>
+      <a href="mariage.html">mariage</a>
+      <a href="restauration.html">restauration</a>
+    </div>
+    <a href="index.html" class="nav-logo"><span class="logo-main">Vanille Bellion</span><span class="logo-sub">Hop Prod</span></a>
+    <div class="nav-right">
+      <a href="index.html#bio">à propos</a>
+      <a href="contact.html">me contacter</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="equestre.html">équestre</a>
+    <a href="mariage.html">mariage</a>
+    <a href="restauration.html">restauration</a>
+    <a href="index.html#bio">à propos</a>
+    <a href="contact.html">me contacter</a>
+  </div>
+
+  <section class="contact-page">
+    <div class="contact-inner">
+      <div class="contact-header">
+        <span class="contact-eyebrow">Contact</span>
+        <h1 class="contact-title">Parlons de votre projet</h1>
+        <p class="contact-intro">Dites-moi qui vous êtes, ce que vous préparez, et quand ça se passe. Je réponds sous 48h.</p>
+      </div>
+
+      <div class="contact-split">
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/vanille.hopprod@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nouveau message depuis hopprod.fr">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://hopprod.fr/contact.html?sent=1">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;top:-9999px;" aria-hidden="true">
+          <div class="contact-row">
+            <div>
+              <label for="prenom">Prénom</label>
+              <input type="text" id="prenom" name="prenom" required>
+            </div>
+            <div>
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" required>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+              <label for="telephone">Téléphone</label>
+              <input type="tel" id="telephone" name="telephone">
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div>
+              <label for="type">Type de projet</label>
+              <select id="type" name="type" required>
+                <option value="">— Choisir —</option>
+                <option value="equestre">Équestre</option>
+                <option value="mariage">Mariage</option>
+                <option value="restauration">Restauration</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div>
+              <label for="date">Date souhaitée</label>
+              <input type="date" id="date" name="date">
+            </div>
+          </div>
+
+          <div>
+            <label for="message">Votre projet en quelques mots</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Lieu, ambiance, ce qui compte pour vous…"></textarea>
+          </div>
+
+          <button type="submit" class="contact-submit">Envoyer</button>
+        </form>
+
+        <aside class="contact-aside">
+          <div class="aside-portrait">
+            <img src="images/Vanille_Oliva-29.jpg" alt="Vanille Bellion">
+          </div>
+          <div class="aside-name">Vanille Bellion</div>
+          <div class="aside-role">Photographe &amp; vidéaste</div>
+          <div class="aside-divider"></div>
+          <ul class="aside-details">
+            <li>
+              <span class="label">Email</span>
+              <a href="mailto:vanille.hopprod@gmail.com">vanille.hopprod@gmail.com</a>
+            </li>
+            <li>
+              <span class="label">Téléphone</span>
+              <a href="tel:+33663661296">06 63 66 12 96</a>
+            </li>
+            <li>
+              <span class="label">WhatsApp</span>
+              <a href="https://call.whatsapp.com/voice/IaOHeJmBFeqGKY9FwevD1k" target="_blank" rel="noopener">Appel direct</a>
+            </li>
+            <li>
+              <span class="label">Localisation</span>
+              <span class="value">Bretagne — partout en France</span>
+            </li>
+          </ul>
+          <div class="aside-socials">
+            <a href="https://www.instagram.com/hop_prod/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/profile.php?id=61573186678377" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="contact-faq">
+        <h3>Les questions qu'on me pose</h3>
+        <details>
+          <summary>Vous déplacez-vous hors Bretagne&nbsp;?</summary>
+          <p>Oui, partout en France. Les frais de déplacement s'ajoutent selon la distance.</p>
+        </details>
+        <details>
+          <summary>Dans combien de temps reçoit-on les images&nbsp;?</summary>
+          <p>15 jours pour une séance, 4 à 6 semaines pour un mariage complet, ~8 semaines pour un film. Un teaser arrive avant quand c'est possible.</p>
+        </details>
+        <details>
+          <summary>Comment se passe la réservation&nbsp;?</summary>
+          <p>Un acompte de 30&nbsp;% est parfois demandé.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="mailto:vanille.hopprod@gmail.com">vanille.hopprod@gmail.com</a>
+        <span class="dot"></span>
+        <a href="tel:+33663661296">06 63 66 12 96</a>
+        <span class="dot"></span>
+        <a href="https://www.instagram.com/hop_prod/" target="_blank" rel="noopener">Instagram</a>
+        <span class="dot"></span>
+        <a href="https://www.facebook.com/profile.php?id=61573186678377" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div>
+        <span>© 2026 Hop Prod</span>
+        <span class="dot"></span>
+        <a href="#">Mentions légales</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://call.whatsapp.com/voice/IaOHeJmBFeqGKY9FwevD1k" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32"><path d="M16.003 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.355.617 4.648 1.79 6.667L2.667 29.333l6.835-1.79a13.3 13.3 0 0 0 6.5 1.657h.005c7.363 0 13.333-5.973 13.333-13.333S23.36 2.667 16.003 2.667zm7.797 18.85c-.328.925-1.912 1.77-2.677 1.883-.685.104-1.55.148-2.5-.156-.576-.183-1.315-.427-2.263-.836-3.979-1.719-6.577-5.723-6.776-5.988-.198-.266-1.62-2.157-1.62-4.115 0-1.959 1.028-2.922 1.392-3.32.365-.398.795-.497 1.06-.497s.53.003.762.014c.244.012.572-.093.895.684.332.795 1.126 2.754 1.225 2.954.1.2.167.432.033.697-.133.266-.199.432-.398.664-.199.232-.419.518-.598.696-.199.199-.406.414-.175.811.232.397 1.03 1.7 2.21 2.753 1.515 1.352 2.794 1.772 3.19 1.97.398.2.63.167.862-.1.232-.265.994-1.16 1.26-1.559.265-.398.531-.331.895-.199.365.133 2.32 1.095 2.717 1.294.398.2.663.298.762.465.1.167.1.963-.228 1.889z"/></svg>
+  </a>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.mobile-menu');
+    toggle?.addEventListener('click', () => { toggle.classList.toggle('open'); menu.classList.toggle('open'); });
+    document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => {
+      toggle.classList.remove('open'); menu.classList.remove('open');
+    }));
+    const page = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav a').forEach(a => {
+      if (a.getAttribute('href') === page) a.classList.add('active');
+    });
+  </script>
+</body>
+</html>

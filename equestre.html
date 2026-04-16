@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Équestre — Hop Prod</title>
+  <meta name="description" content="Photographie et vidéo équestre par Vanille — concours, séances cavalier-cheval, écuries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav scrolled">
+    <div class="nav-left">
+      <a href="equestre.html">équestre</a>
+      <a href="mariage.html">mariage</a>
+      <a href="restauration.html">restauration</a>
+    </div>
+    <a href="index.html" class="nav-logo"><span class="logo-main">Vanille Bellion</span><span class="logo-sub">Hop Prod</span></a>
+    <div class="nav-right">
+      <a href="index.html#bio">à propos</a>
+      <a href="contact.html">me contacter</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="equestre.html">équestre</a>
+    <a href="mariage.html">mariage</a>
+    <a href="restauration.html">restauration</a>
+    <a href="index.html#bio">à propos</a>
+    <a href="contact.html">me contacter</a>
+  </div>
+
+  <!-- GALERIE -->
+  <section class="gallery">
+    <div class="item tall"><img src="images/eq-1.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item"><img src="images/eq-2.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item"><img src="images/eq-3.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item wide"><img src="images/eq-4.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item"><img src="images/eq-5.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item"><img src="images/eq-6.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item tall"><img src="images/eq-7.jpg" alt="" onerror="this.style.display='none'"></div>
+    <div class="item wide"><img src="images/eq-8.jpg" alt="" onerror="this.style.display='none'"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="mailto:vanille.hopprod@gmail.com">vanille.hopprod@gmail.com</a>
+        <span class="dot"></span>
+        <a href="tel:+33663661296">06 63 66 12 96</a>
+        <span class="dot"></span>
+        <a href="https://www.instagram.com/hop_prod/" target="_blank" rel="noopener">Instagram</a>
+        <span class="dot"></span>
+        <a href="https://www.facebook.com/profile.php?id=61573186678377" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div>
+        <span>© 2026 Hop Prod</span>
+        <span class="dot"></span>
+        <a href="#">Mentions légales</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://call.whatsapp.com/voice/IaOHeJmBFeqGKY9FwevD1k" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32"><path d="M16.003 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.355.617 4.648 1.79 6.667L2.667 29.333l6.835-1.79a13.3 13.3 0 0 0 6.5 1.657h.005c7.363 0 13.333-5.973 13.333-13.333S23.36 2.667 16.003 2.667zm7.797 18.85c-.328.925-1.912 1.77-2.677 1.883-.685.104-1.55.148-2.5-.156-.576-.183-1.315-.427-2.263-.836-3.979-1.719-6.577-5.723-6.776-5.988-.198-.266-1.62-2.157-1.62-4.115 0-1.959 1.028-2.922 1.392-3.32.365-.398.795-.497 1.06-.497s.53.003.762.014c.244.012.572-.093.895.684.332.795 1.126 2.754 1.225 2.954.1.2.167.432.033.697-.133.266-.199.432-.398.664-.199.232-.419.518-.598.696-.199.199-.406.414-.175.811.232.397 1.03 1.7 2.21 2.753 1.515 1.352 2.794 1.772 3.19 1.97.398.2.63.167.862-.1.232-.265.994-1.16 1.26-1.559.265-.398.531-.331.895-.199.365.133 2.32 1.095 2.717 1.294.398.2.663.298.762.465.1.167.1.963-.228 1.889z"/></svg>
+  </a>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.querySelector('.mobile-menu');
+    toggle?.addEventListener('click', () => {
+      toggle.classList.toggle('open');
+      menu.classList.toggle('open');
+    });
+    document.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => {
+      toggle.classList.remove('open'); menu.classList.remove('open');
+    }));
+    const page = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.nav a').forEach(a => {
+      if (a.getAttribute('href') === page) a.classList.add('active');
+    });
+  </script>
+</body>
+</html>
